@@ -1,0 +1,61 @@
+/* A freight yard at dusk in steel greys: a container, a truck and two wagons on a stone island. Amber marks what you use.
+   The shared workbench is assets/css/insights-tool.css; this file keeps the colours and the tool's own parts. */
+:root { --bg:#1b2530; --text:#eef3f6; --muted:#b8c6d0; --accent:#ffbe55; --accent-ink:#2a1700; --focus:#ffffff; --line:rgb(255 255 255 / .2); --stage-bg:linear-gradient(#1d2a38,#3e5468); --shade:16 24 32; --panel:24 34 44; }
+:root:not([data-theme="light"]) .hero :is(.eyebrow, .title) { text-shadow:0 1px 2px rgb(0 0 0 / .85), 0 0 16px rgb(16 24 32 / .9); }
+.stage[data-beat="calc"] .mood { opacity:1; background:linear-gradient(rgb(27 37 48 / .6), rgb(27 37 48 / .6)); }
+
+.hint, .note { margin:6px 0 0; font-size:.875rem; color:var(--muted); }
+.bench > .panel fieldset > :not(legend) { clear:both; } /* the shared form floats each legend */
+.two, .three { display:grid; gap:0 12px; align-items:end; }
+.two { grid-template-columns:1fr 1fr; }
+.three { grid-template-columns:repeat(3, 1fr); }
+@media (max-width:420px) { .three { grid-template-columns:1fr 1fr; } }
+
+/* The four modes: one tab each */
+.opts { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:4px; }
+.opts button { min-height:48px; padding:8px 12px; border:1px solid var(--line); border-radius:12px; font:inherit; font-weight:600; text-align:start; color:var(--text); background:var(--surface); cursor:pointer; }
+.opts button[aria-selected="true"] { border-color:var(--accent); box-shadow:inset 0 -3px 0 var(--accent); }
+.opts button:focus-visible { outline:2px solid var(--focus); outline-offset:3px; }
+
+/* Choices and boxes to tick */
+.choice, .checks { display:grid; gap:8px; margin-top:12px; }
+.checks { grid-template-columns:repeat(3, 1fr); margin-top:4px; }
+.choice label, .check { display:grid; grid-template-columns:auto 1fr; align-items:start; gap:10px; min-height:44px; padding:8px 10px; border:1px solid var(--line); border-radius:10px; font-size:.875rem; cursor:pointer; }
+.check { margin-top:10px; }
+.checks .check { margin-top:0; }
+.bench > .panel :is(.choice, .check) input { width:20px; min-height:20px; height:20px; margin:2px 0 0; padding:0; border:0; background:none; accent-color:var(--accent); }
+.choice label:has(input:checked), .check:has(input:checked) { border-color:var(--accent); }
+.choice input:focus-visible, .check input:focus-visible { outline:2px solid var(--focus); outline-offset:3px; }
+
+/* One fold for rarely used fields */
+details.more { margin-top:16px; padding-top:10px; border-top:1px dashed var(--line); }
+details.more > summary { min-height:44px; display:flex; align-items:center; font-weight:600; color:var(--accent); cursor:pointer; }
+
+/* The sheet */
+.sheet .chip.info { color:#1e3a5f; background:#e0ecfa; }
+.dirs { width:100%; margin-top:10px; border-collapse:collapse; font-size:.9375rem; font-variant-numeric:tabular-nums; }
+.dirs :is(th, td) { padding:6px 4px; border-bottom:1px solid #e2e8f0; text-align:start; }
+.dirs thead th { font-size:.75rem; font-weight:700; color:#475569; hyphens:auto; }
+.dirs td:last-child { font-size:1.15rem; }
+.notes, .checklist { margin:12px 0 0; padding:0; list-style:none; }
+.notes li, .checklist li { margin-bottom:8px; }
+.checklist small { color:#64748b; }
+.sheet details.how { margin-top:16px; padding-top:10px; border-top:1px solid #e2e8f0; font-size:.875rem; color:#334155; }
+.sheet details.how > summary { font-weight:700; cursor:pointer; color:#0f172a; }
+
+/* The teaching after the tool is folded (design rules 6.1) */
+.about details.fold > summary { list-style:none; cursor:pointer; }
+.about details.fold > summary::-webkit-details-marker { display:none; }
+.about details.fold > summary h2 { display:inline; }
+.about details.fold > summary::after { content:"+"; float:inline-end; font:700 1.4rem/1 var(--display); color:var(--accent); }
+.about details.fold[open] > summary::after { content:"−"; }
+
+/* Design rules 6.1: the hero takes about 40% of the first screen, so the first field shows at 1280×800 */
+.tool-page .beat.hero { min-height:0; padding:5.25rem 0 1.25rem; }
+.tool-page .hero .title { font-size:clamp(2.6rem, 4.6vw, 4.2rem); }
+.tool-page .hero .facts { margin-top:12px; padding:6px 0; }
+.tool-page .hero .start { margin-top:14px; }
+.tool-page .bench-beat { padding-top:8px; }
+.actions.end { margin-top:18px; }
+@media (max-width:899px) { .tool-page .beat.hero { min-height:0; padding:4.5rem 0 1rem; } }
+@media (min-width:900px) { .tool-page .hero .start { display:none; } }

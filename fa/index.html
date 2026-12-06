@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>محاسبه مهار بار: کانتینر، کامیون و واگن - مصطفی سعیدان</title>
+  <meta name="description" content="باری که در کانتینر یا روی کامیون است چند تسمه یا زنجیر لازم دارد، بر پایهٔ راهنمای سریع مهار کد CTU، و آیا بار داخل واگن با راهنمای بارگیری UIC یا پیوست ۳ SMGS می‌خواند.">
+  <meta name="theme-color" content="#1b2530">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:title" content="محاسبه مهار بار">
+  <meta property="og:description" content="تعداد مهار برای کانتینر و کامیون؛ کنترل قاعده‌های UIC و SMGS برای بار داخل واگن.">
+  <meta property="og:image" content="https://mostahub.com/insights/share/load-securing-calculator-fa.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="article:published_time" content="2026-12-05">
+  <link rel="canonical" href="https://mostahub.com/insights/load-securing-calculator/fa/">
+  <link rel="alternate" hreflang="en" href="https://mostahub.com/insights/load-securing-calculator/">
+  <link rel="alternate" hreflang="fa" href="https://mostahub.com/insights/load-securing-calculator/fa/">
+  <link rel="alternate" hreflang="ru" href="https://mostahub.com/insights/load-securing-calculator/ru/">
+  <link rel="alternate" hreflang="x-default" href="https://mostahub.com/insights/load-securing-calculator/">
+  <!-- Fonts: Big Shoulders Display for display, Inter for text, Vazirmatn for Persian -->
+  <link vite-ignore rel="stylesheet" href="../../../assets/fonts/fonts.css">
+  <!-- The site's shared frame, loaded from mostahub.com at runtime (vite-ignore: the build leaves these tags alone) -->
+  <link vite-ignore rel="stylesheet" href="../../../assets/css/scenes.css">
+  <link vite-ignore rel="stylesheet" href="../../../assets/css/insights-post.css">
+  <link vite-ignore rel="stylesheet" href="../../../assets/css/insights-world.css">
+  <link vite-ignore rel="stylesheet" href="../../../assets/css/insights-tool.css">
+  <link vite-ignore rel="stylesheet" href="../../../assets/css/insights-prefs.css">
+  <script vite-ignore src="../../../assets/js/insights-prefs.js"></script>
+</head>
+<body>
+  <a class="skip" href="#tool">رفتن به ابزار</a>
+
+  <!-- The world: a small freight yard drawn by the app (src/world.ts). Decorative; the page carries all the content. -->
+  <div class="stage" id="stage" data-beat="hero" aria-hidden="true">
+    <svg id="sky" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" focusable="false"></svg>
+    <svg id="land" focusable="false"><g id="cam"><g id="back"></g><g id="mid"></g><g id="front"></g><g id="fx"></g></g></svg>
+    <div class="mood"></div>
+    <div class="shade"></div>
+  </div>
+
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <a class="back" href="../../">→ همهٔ نوشته‌ها</a>
+      <span class="by">مصطفی سعیدان</span>
+      <a class="lang" href="../" hreflang="en" lang="en">English</a><a class="lang" href="../ru/" hreflang="ru" lang="ru">Русский</a>
+    </div>
+    <div class="route" aria-hidden="true"><div class="route-fill"></div></div>
+  </header>
+
+  <main id="story" class="tool-page">
+<section class="beat hero" data-stop data-beat="hero"><div class="wrap"><p class="eyebrow">کانتینر، کامیون و واگن</p><h1 class="title">مهار درست بار</h1><p class="dek">بار در کانتینر یا روی کامیون چند مهار می‌خواهد، و بار داخل واگن با قاعده‌های UIC یا SMGS می‌خواند یا نه.</p><dl class="facts"><div><dt>نوشته برای</dt><dd>Mostahub</dd></div><div><dt>قالب</dt><dd>ابزار تعاملی</dd></div><div><dt>تاریخ</dt><dd><time datetime="2026-12-05">۱۴ آذر ۱۴۰۵</time></dd></div></dl><a class="start" href="#tool">شروع <span aria-hidden="true">↓</span></a></div></section>
+<section class="beat bench-beat" id="tool" data-stop data-beat="calc"><div class="wrap bench" id="app"><noscript><p class="panel">این ابزار به جاوااسکریپت نیاز دارد. توضیح و منابع پایین صفحه بدون آن هم خوانده می‌شوند.</p></noscript></div></section>
+<section class="beat end about" data-stop data-beat="summary"><div class="wrap about-grid"><details class="panel fold"><summary><h2>اول اصطکاک، بعد مهار</h2></summary><p class="lead">وقتی ترمز، پیچ جاده یا موج بیش از توان اصطکاک به بار فشار بیاورد، بار سُر می‌خورد. تسمه و زنجیر بار را به کف می‌فشارند یا نگه می‌دارند و مهار با قید، جلوی حرکت را کامل می‌گیرد.</p><p>راهنمای سریع مهار کد CTU برای هر ضریب اصطکاک و هر روش بستن، چاپ کرده که یک مهار چند تن را نگه می‌دارد. ابزار همین جدول‌های چاپی را می‌خواند، پس هر عدد روی کاغذ قابل بررسی است.</p></details><details class="panel fold"><summary><h2>واگن بار خودش را نگه می‌دارد</h2></summary><p class="lead">باری که مستقیم داخل واگن چیده می‌شود بیشتر با دیواره، کناره و ستون‌های واگن نگه داشته می‌شود، با قاعده‌های مشخص برای فاصله، ارتفاع و فضای آزاد.</p><p>در شبکهٔ استاندارد ۱۴۳۵ میلی‌متری (ایران، ترکیه، اروپا) راهنمای بارگیری UIC این قاعده‌ها را برای هر نوع کالا تعیین می‌کند. در شبکهٔ ۱۵۲۰ پیوست ۳ SMGS نیرویی را که مهار باید تحمل کند حساب می‌کند. چادر بار را محافظت می‌کند و هیچ‌وقت مهار به حساب نمی‌آید.</p></details><details class="panel fold"><summary><h2>منابع و دامنه</h2></summary><div class="source" id="source"><p><a href="https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/1497.pdf" target="_blank" rel="noopener noreferrer">کد CTU، بخشنامهٔ MSC.1/Circ.1497</a> و <a href="https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/1498.pdf" target="_blank" rel="noopener noreferrer">راهنمای سریع مهار آن، MSC.1/Circ.1498</a> از سازمان بین‌المللی دریانوردی. <a href="https://uic.org/freight/load-safety/article/loading-guidelines" target="_blank" rel="noopener noreferrer">راهنمای بارگیری UIC</a>، جلد ۱ و ۲، ویرایش ۱ آوریل ۲۰۲۶. پیوست ۳ SMGS (شرایط فنی چیدن و مهار بار)، جلد ۱، ویرایش ۱ ژوئیه ۲۰۲۲. همه بین ۱۰ تا ۱۴ آذر ۱۴۰۵ خوانده شده‌اند. ابزار به عددها و بندهای آن‌ها ارجاع می‌دهد و جدول‌هایشان را بازنشر نمی‌کند.</p><p>ابزاری آموزشی از مصطفی سعیدان است، نه طرح مهار. حرف آخر با راه‌آهن، حمل‌کننده یا بازرس صلاحیت‌دار است. هیچ عددی از این دستگاه بیرون نمی‌رود.</p></div></details></div><div class="wrap about-foot"><div class="origin" id="origin"><p class="origin-from">نوشته برای همین سایت</p><p>کنترل این‌که بار چطور نگه داشته می‌شود: مهار در کانتینر و روی کامیون، و قاعده‌های بار داخل واگن.</p><a class="origin-btn" href="https://www.linkedin.com/in/frt-mosa/" target="_blank" rel="noopener noreferrer">دنبال کردن مصطفی در لینکدین ↗</a></div><nav class="more" aria-label="بیشتر بخوانید"><p class="more-label">بیشتر بخوانید</p><ul><li><a href="../../cargo-load-optimizer/">چیدمان بار</a></li><li><a href="../../wagon-turnaround/">گردش واگن</a></li><li><a href="../../demurrage-detention-calculator/">دموراژ و دیتنشن</a></li><li><a href="../../chargeable-weight-calculator/">وزن قابل‌پرداخت</a></li></ul><a class="all" href="../../">→ همهٔ نوشته‌ها</a></nav></div></section>
+</main>
+  <footer class="foot">
+    <div class="wrap">
+      <p>© <span data-year-start="2025" data-current-year>2025</span> Mostahub. تمام حقوق محفوظ است.</p>
+      <p>
+        <a href="../../../index.html">خانه</a> |
+        <a href="../../../sections/business.html">کسب‌وکار</a> |
+        <a href="../../../sections/personal.html">شخصی</a> |
+        <a href="../../">نوشته‌ها</a>
+      </p>
+    </div>
+  </footer>
+
+  <script vite-ignore src="../../../assets/js/scenes.js"></script>
+  <script vite-ignore src="../../../assets/js/insights-post.js"></script>
+  <script vite-ignore src="../../../assets/js/insights-world.js"></script>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>

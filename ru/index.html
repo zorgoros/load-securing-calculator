@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор крепления груза: контейнеры, грузовики и вагоны - Mostafa Saeedan</title>
+  <meta name="description" content="Сколько средств крепления нужно грузу в контейнере или на грузовике по Краткому руководству Кодекса ГТЕ (CTU Code) и соответствует ли груз в вагоне Правилам погрузки UIC или Приложению 3 к СМГС.">
+  <meta name="theme-color" content="#1b2530">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Калькулятор крепления груза">
+  <meta property="og:description" content="Крепление в контейнерах и на грузовиках; проверка груза в вагоне по UIC и СМГС.">
+  <meta property="og:image" content="https://mostahub.com/insights/share/load-securing-calculator-ru.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="article:published_time" content="2026-12-05">
+  <link rel="canonical" href="https://mostahub.com/insights/load-securing-calculator/ru/">
+  <link rel="alternate" hreflang="en" href="https://mostahub.com/insights/load-securing-calculator/">
+  <link rel="alternate" hreflang="fa" href="https://mostahub.com/insights/load-securing-calculator/fa/">
+  <link rel="alternate" hreflang="ru" href="https://mostahub.com/insights/load-securing-calculator/ru/">
+  <link rel="alternate" hreflang="x-default" href="https://mostahub.com/insights/load-securing-calculator/">
+  <!-- Fonts: Big Shoulders Display for display, Inter for text, Vazirmatn for Persian -->
+  <link vite-ignore rel="stylesheet" href="../../../assets/fonts/fonts.css">
+  <!-- The site's shared frame, loaded from mostahub.com at runtime (vite-ignore: the build leaves these tags alone) -->
+  <link vite-ignore rel="stylesheet" href="../../../assets/css/scenes.css">
+  <link vite-ignore rel="stylesheet" href="../../../assets/css/insights-post.css">
+  <link vite-ignore rel="stylesheet" href="../../../assets/css/insights-world.css">
+  <link vite-ignore rel="stylesheet" href="../../../assets/css/insights-tool.css">
+  <link vite-ignore rel="stylesheet" href="../../../assets/css/insights-prefs.css">
+  <script vite-ignore src="../../../assets/js/insights-prefs.js"></script>
+</head>
+<body>
+  <a class="skip" href="#tool">Перейти к инструменту</a>
+
+  <!-- The world: a small freight yard drawn by the app (src/world.ts). Decorative; the page carries all the content. -->
+  <div class="stage" id="stage" data-beat="hero" aria-hidden="true">
+    <svg id="sky" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" focusable="false"></svg>
+    <svg id="land" focusable="false"><g id="cam"><g id="back"></g><g id="mid"></g><g id="front"></g><g id="fx"></g></g></svg>
+    <div class="mood"></div>
+    <div class="shade"></div>
+  </div>
+
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <a class="back" href="../../">← Все публикации</a>
+      <span class="by">Mostafa Saeedan</span>
+      <a class="lang" href="../" hreflang="en" lang="en">English</a><a class="lang" href="../fa/" hreflang="fa" lang="fa">فارسی</a>
+    </div>
+    <div class="route" aria-hidden="true"><div class="route-fill"></div></div>
+  </header>
+
+  <main id="story" class="tool-page">
+<section class="beat hero" data-stop data-beat="hero"><div class="wrap"><p class="eyebrow">Контейнеры, грузовики и вагоны · CTU Code, UIC, СМГС</p><h1 class="title">Крепление груза</h1><p class="dek">Сколько креплений нужно грузу в контейнере или на грузовике и соответствует ли груз в вагоне правилам UIC или СМГС.</p><dl class="facts"><div><dt>Написано для</dt><dd>Mostahub</dd></div><div><dt>Формат</dt><dd>Интерактивный инструмент</dd></div><div><dt>Дата</dt><dd><time datetime="2026-12-05">5 декабря 2026</time></dd></div></dl><a class="start" href="#tool">Начать <span aria-hidden="true">↓</span></a></div></section>
+<section class="beat bench-beat" id="tool" data-stop data-beat="calc"><div class="wrap bench" id="app"><noscript><p class="panel">Калькулятору нужен JavaScript. Пояснение и источники ниже читаются и без него.</p></noscript></div></section>
+<section class="beat end about" data-stop data-beat="summary"><div class="wrap about-grid"><details class="panel fold"><summary><h2>Сначала трение, потом крепление</h2></summary><p class="lead">Груз сдвигается, когда торможение, кривые или волны толкают его сильнее, чем держит трение. Обвязки прижимают его к полу или удерживают, упоры останавливают полностью.</p><p>Краткое руководство по креплению Кодекса ГТЕ печатает для каждого коэффициента трения и каждого способа крепления, сколько тонн держит одно крепление. Инструмент читает эти таблицы, поэтому каждую цифру можно проверить на бумаге.</p></details><details class="panel fold"><summary><h2>Вагон держит свой груз</h2></summary><p class="lead">Груз, погруженный прямо в вагон, держат в основном его стены, борта и стойки, по твёрдым правилам о зазорах, высоте и свободном пространстве.</p><p>На колее 1435 мм (Иран, Турция, Европа) эти правила по видам грузов задают Правила погрузки UIC. На колее 1520 мм Приложение 3 к СМГС даёт расчёт сил, которые должно выдержать крепление. Брезент защищает груз и никогда не считается креплением.</p></details><details class="panel fold"><summary><h2>Источники и рамки</h2></summary><div class="source" id="source"><p>ИМО/МОТ/ЕЭК ООН: <a href="https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/1497.pdf" target="_blank" rel="noopener noreferrer">Кодекс ГТЕ (CTU Code), MSC.1/Circ.1497</a> и <a href="https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/1498.pdf" target="_blank" rel="noopener noreferrer">Краткое руководство по креплению, MSC.1/Circ.1498 (IM5)</a>. <a href="https://uic.org/freight/load-safety/article/loading-guidelines" target="_blank" rel="noopener noreferrer">Правила погрузки UIC</a>, тома 1 и 2, 1 апреля 2026. ОСЖД, Приложение 3 к СМГС «Технические условия размещения и крепления грузов», том I, по состоянию на 1 июля 2022. Прочитаны 1–5 декабря 2026; инструмент ссылается на их значения и пункты и не перепечатывает таблицы.</p><p>Учебный инструмент Mostafa Saeedan, а не схема крепления. Последнее слово за железной дорогой, перевозчиком или аттестованным сюрвейером. Ничего из введённого не покидает это устройство.</p></div></details></div><div class="wrap about-foot"><div class="origin" id="origin"><p class="origin-from">Написано для этого сайта</p><p>Проверка того, как держится груз: крепление в контейнерах и на грузовиках и правила для груза в вагонах.</p><a class="origin-btn" href="https://www.linkedin.com/in/frt-mosa/" target="_blank" rel="noopener noreferrer">Mostafa в LinkedIn ↗</a></div><nav class="more" aria-label="Ещё по теме"><p class="more-label">Ещё по теме</p><ul><li><a href="../../cargo-load-optimizer/">Оптимизатор загрузки</a></li><li><a href="../../wagon-turnaround/">Оборот вагона</a></li><li><a href="../../demurrage-detention-calculator/">Демередж и детеншен</a></li><li><a href="../../chargeable-weight-calculator/">Оплачиваемый вес</a></li></ul><a class="all" href="../../">← Все публикации</a></nav></div></section>
+</main>
+  <footer class="foot">
+    <div class="wrap">
+      <p>© <span data-year-start="2025" data-current-year>2025</span> Mostahub. Все права защищены.</p>
+      <p>
+        <a href="../../../index.html">Главная</a> |
+        <a href="../../../sections/business.html">Бизнес</a> |
+        <a href="../../../sections/personal.html">Личное</a> |
+        <a href="../../">Материалы</a>
+      </p>
+    </div>
+  </footer>
+
+  <script vite-ignore src="../../../assets/js/scenes.js"></script>
+  <script vite-ignore src="../../../assets/js/insights-post.js"></script>
+  <script vite-ignore src="../../../assets/js/insights-world.js"></script>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
